@@ -88,6 +88,8 @@ srun -A <account> --environment=pytorch-25.01-py3 --pty bash
 
 The `--environment` option will look for a valid EDF file (the one we just created), and the loads the specifications of the container (like the image we want to use) from that file, plus the additional options.
 
+You can also specify a different working directory with `--container-workdir=<your-dir>`. You can set it to `$PWD` if you want to be in the current working directory when the container starts.
+
 ### Test
 Once our allocation is granted, we'll be *inside* our running container.
 Since we created a PyTorch Docker image, we can test that all the setup went file with a simple Python script that tries to import the package and runs some setup checks:
