@@ -92,7 +92,7 @@ You can also specify a different working directory with `--container-workdir=<yo
 
 ### Test
 Once our allocation is granted, we'll be *inside* our running container.
-Since we created a PyTorch Docker image, we can test that all the setup went file with a simple Python script that tries to import the package and runs some setup checks:
+Since we created a PyTorch Docker image, we can test that all went fine with a Python script that tries to import the `torch` package and runs some hardware checks:
 
 ```python
 import torch
